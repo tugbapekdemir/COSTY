@@ -1,0 +1,118 @@
+@use "./variables";
+
+.cart-container {
+  margin-top: 50px !important;
+
+  // back to home button
+  .back-to-home-button {
+    display: block;
+    margin: 20px 10px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: variables.$text-color;
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+  // title
+  .cart-title {
+    margin: 30px 10px;
+    font-size: 45px;
+  }
+
+  // cart wrapper
+  .cart-wrapper {
+    display: grid;
+    grid-template-columns: 4fr 1fr;
+    gap: 20px;
+
+    // cart items
+    .cart-items {
+      // cart ıtem
+      .cart-item {
+        display: grid;
+        grid-template-columns: 0.5fr 1fr 0.5fr 0.5fr;
+        align-items: center;
+        padding: 10px 15px;
+        border-bottom: 1px solid rgb(227, 227, 227);
+
+        // image
+        img {
+          width: 80px;
+          height: 80px;
+          object-fit: cover;
+        }
+
+        // product ınfo
+        &-info {
+          display: flex;
+          flex-direction: column;
+          gap: 10px;
+          // product title
+          .cart-item-title {
+            font-size: 20px;
+            font-weight: 400;
+          }
+          // product quantity
+          .cart-item-quantity {
+            border: 1px solid variables.$text-color;
+            width: 40px;
+            text-align: center;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+          }
+        }
+
+        // price
+        .cart-item-price {
+          font-size: 20px;
+          font-weight: 500;
+        }
+
+        // remove button
+        .remove-button {
+          background-color: crimson;
+          color: variables.$bg-color;
+          padding: 8px;
+          max-width: 100px;
+          font-weight: 600;
+          cursor: pointer;
+        }
+      }
+    }
+
+    // checkbox
+    .cart-checkbox {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+
+      // total price
+
+      h2 {
+        font-size: 32px;
+        white-space: nowrap;
+        font-weight: 600;
+      }
+      // checkout btn
+      .checkout-btn {
+        background-color: variables.$main-color;
+        color: variables.$bg-color;
+        padding: 10px;
+        font-size: 17px;
+        border-radius: 5px;
+        max-width: 150px;
+        cursor: pointer;
+      }
+      // fee title
+
+      .fee-title {
+        font-size: 20px;
+        font-weight: bold;
+        white-space: nowrap;
+      }
+    }
+  }
+}
